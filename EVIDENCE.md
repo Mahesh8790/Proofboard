@@ -1,6 +1,6 @@
 # Proofboard | Codex evidence pack
 
-Workshop attended 20 December 2026. Target date 20 January 2027. Local prototype v1.0.0.
+Workshop attended 20 December 2026. Target date 20 January 2027. [Public repository](https://github.com/Mahesh8790/Proofboard) · [Runnable release v1.0.0](https://github.com/Mahesh8790/Proofboard/releases/tag/v1.0.0).
 
 ## Problem and result
 
@@ -19,7 +19,7 @@ This is a working map of the eight stages. The public challenge page names Under
 | Test | Captured the failed continuation sort in 2f8e73b. Nine tests passed and one failed. The base name appeared after image 2 and image 10. |
 | Review | Removed extensions before comparison in 320da1a. All ten tests then passed. Used Windows ZIP reading and SHA-256 to compare all ten private images in order to their sources. |
 | Release | Built Proofboard.html using node build.js in d722670. The bundled script parsed and had no remote assets. A participant screenshot confirmed standalone startup and revealed an extra file picker. A targeted CSS rule now keeps the hidden input out of the layout. Participant screenshots of the rebuilt standalone page confirmed that the extra picker was gone. Try a sample displayed Original issue, Failing test and Verified fix in order, with three captures, three steps and no gaps. The privacy box was unchecked and download remained disabled. After privacy confirmation, the standalone app downloaded a 78,002-byte ZIP. Windows opened the archive and decoded all three 720 × 420 PNGs. The HTML image paths matched manifest order, and each image size and ZIP CRC32 matched its manifest entry. |
-| Automate | The GitHub workflow in d722670 checks syntax, runs tests and builds an HTML artifact. Local commands ran successfully. The hosted workflow has not run. |
+| Automate | The GitHub workflow in d722670 checks syntax, runs tests and builds an HTML artifact. Local commands ran successfully. [GitHub Actions run 50653101373](https://github.com/Mahesh8790/Proofboard/actions/runs/50653101373) passed on commit 7593f61. |
 
 ## Model and tool record
 
@@ -34,4 +34,4 @@ Codex (GPT-6 based) handled the stages above in one session. The exact effort se
 
 ## Limitations and next steps
 
-The pack retains original image metadata. The review checkbox is a reminder, not automatic redaction. No draft survives a reload. Step gaps after the highest known step cannot be inferred. Public GitHub publication, official stage mapping and challenge submission are pending.
+The pack retains original image metadata. The review checkbox is a reminder, not automatic redaction. No draft survives a reload. Step gaps after the highest known step cannot be inferred. The public release contains the standalone application. The original screenshots and exported private gallery remain outside the repository. Official stage mapping and challenge submission are pending.

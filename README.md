@@ -2,6 +2,10 @@
 
 Turn a folder of screenshots into a reviewable submission ZIP on your own computer.
 
+[Download Proofboard 1.0.0](https://github.com/Mahesh8790/Proofboard/releases/download/v1.0.0/Proofboard.html) · [View the Codex evidence pack](EVIDENCE.md) · [Automated checks](https://github.com/Mahesh8790/Proofboard/actions)
+
+Save the HTML file and open it in a browser. Choose **Try a sample** to explore without using private images.
+
 ## Why
 
 One workshop produced ten screenshots for six numbered steps. Extra captures had names like “image 2”. Manually sorting those files made it hard to spot gaps, check the order or tell which pictures would be shared.
