@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src blob: data:; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>Proofboard · Local evidence studio</title><link rel="stylesheet" href="style.css">
+<script defer src="core.js"></script><script defer src="app.js"></script></head>
+<body><header><b><span class="logo">▥</span> Proofboard</b><small>● &nbsp; Local only</small></header>
+<main><section class="intro"><div><small>01 / COLLECT &nbsp; → &nbsp; 02 / REVIEW &nbsp; → &nbsp; 03 / EXPORT</small>
+<h1>Make your work easy to follow.</h1><p>Group screenshots by step, explain what changed and share one offline gallery.</p></div>
+<button id="add">＋ Add screenshots</button><input hidden id="files" type="file" multiple accept="image/png,image/jpeg,image/webp"></section>
+<div class="workspace"><section>
+<div id="drop"><div class="illustration" aria-hidden="true"><i></i><i></i><i>✓</i></div>
+<h2>Drop screenshots here</h2><p>PNG, JPEG or WebP · Up to 150 images or 120 MiB</p>
+<button id="browse">Choose files</button> <button id="demo" class="light">Try a sample</button></div>
+<div id="toolbar" hidden><h2>Review order</h2><button id="sort" class="light">Sort by step</button><button id="clear" class="light">Clear</button></div>
+<p id="status" role="status"></p><div id="cards"></div></section>
+<aside><small>SUBMISSION PACK</small><label>Project title<input id="title" maxlength="100" value="Workshop evidence"></label>
+<label>Model and effort (optional)<input id="model" maxlength="160" placeholder="Use your session’s actual settings"></label>
+<div class="stats"><div><b id="count">0</b>Captures</div><div><b id="steps">0</b>Steps</div><div><b id="size">0</b>MiB</div></div>
+<div id="health">Start filenames with 01, 02, 03 to check for missing steps.</div>
+<p id="missing"></p><label class="check"><input type="checkbox" id="review"> I checked the images and text for private details.</label>
+<button disabled id="export">Download ZIP ↓</button>
+<p>Includes original image bytes, an HTML gallery and a JSON manifest. Extract before opening.</p>
+<p>Edits live in this tab until you export. Reloading clears them.</p></aside></div>
+</main>
+<dialog id="preview"><form method="dialog"><button>Close ×</button></form><img alt="Screenshot preview" id="full"></dialog>
+<template id="card"><article>
+<button class="thumb" title="Open full preview"><img alt="Preview"></button>
+<div class="edit"><small></small><input class="caption" aria-label="Caption" maxlength="160">
+<div class="row"><label>Step<input type="number" min="1" max="999" class="step"></label><label>Stage<input class="stage" maxlength="60" list="stages" placeholder="Optional"></label></div>
+<textarea rows="2" maxlength="600" placeholder="What does this show?" aria-label="Evidence note"></textarea>
+<div class="actions"><button aria-label="Move earlier">↑</button><button aria-label="Move later">↓</button><button>Remove</button></div>
+</div></article></template><datalist id="stages"></datalist>
+</body></html>
