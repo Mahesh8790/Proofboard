@@ -18,7 +18,7 @@ This is a working map of the eight stages. The public challenge page names Under
 | Build | Added sample data, caption and stage fields, preview, removal, reorder and export in c379591. Browser changes stay in memory. |
 | Test | Captured the failed continuation sort in 2f8e73b. Nine tests passed and one failed. The base name appeared after image 2 and image 10. |
 | Review | Removed extensions before comparison in 320da1a. All ten tests then passed. Used Windows ZIP reading and SHA-256 to compare all ten private images in order to their sources. |
-| Release | Built Proofboard.html using node build.js in d722670. The bundled script parsed and had no remote assets. A participant screenshot confirmed standalone startup and revealed an extra file picker. A targeted CSS rule now keeps the hidden input out of the layout. A visual recheck of the rebuilt file is pending. |
+| Release | Built Proofboard.html using node build.js in d722670. The bundled script parsed and had no remote assets. A participant screenshot confirmed standalone startup and revealed an extra file picker. A targeted CSS rule now keeps the hidden input out of the layout. Participant screenshots of the rebuilt standalone page confirmed that the extra picker was gone. Try a sample displayed Original issue, Failing test and Verified fix in order, with three captures, three steps and no gaps. The privacy box was unchecked and download remained disabled. The screenshots did not verify a standalone export. |
 | Automate | The GitHub workflow in d722670 checks syntax, runs tests and builds an HTML artifact. Local commands ran successfully. The hosted workflow has not run. |
 
 ## Model and tool record
