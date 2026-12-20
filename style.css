@@ -24,3 +24,4 @@ article{display:grid;grid-template-columns:42% 1fr;padding:16px;gap:18px;margin-
 dialog{border:0;border-radius:14px;max-width:96vw;max-height:96vh}dialog::backdrop{background:#152a24c9}dialog img{max-width:100%;display:block;margin-top:8px}dialog form{text-align:right}body.drag main{outline:3px dashed #26725a}
 @media(max-width:850px){.workspace{grid-template-columns:1fr}.intro{align-items:start;flex-direction:column}#drop{padding:45px 8px}aside{position:static}}
 @media(max-width:560px){article{grid-template-columns:1fr}#toolbar{flex-wrap:wrap}button{padding:10px 12px}header{font-size:19px}.intro{padding:25px 0}#drop button{margin-bottom:6px}}
+input[hidden]{display:none}
