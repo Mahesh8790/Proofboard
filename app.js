@@ -23,6 +23,7 @@ function refresh(changed=true) {
 function remove(item) {
   URL.revokeObjectURL(item.url);
   items.splice(items.indexOf(item),1);
+  el('status').textContent='Capture removed. Original file unchanged.';
 }
 function render() {
   el('drop').hidden = !!items.length;

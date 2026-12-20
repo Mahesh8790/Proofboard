@@ -46,7 +46,7 @@ const Proof = (() => {
   }
   function sort(items) {
     return items.sort((a,b) => (a.step||1000)-(b.step||1000) ||
-      a.name.localeCompare(b.name,'en',{numeric:true}));
+      a.name.replace(/\.[^.]+$/, '').localeCompare(b.name.replace(/\.[^.]+$/, ''),'en',{numeric:true}));
   }
   // Standard ZIP, stored entries. Screenshots are already compressed.
   function zip(entries) {
